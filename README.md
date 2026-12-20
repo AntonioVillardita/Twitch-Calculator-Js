@@ -3,14 +3,16 @@
 
 # Twitch Sub Calculator
 
-## Descrizione
+## Description
 
-Un calcolatore degli abbonamenti della piattaforma streaming Twitch.
+A subscription earnings calculator for the Twitch streaming platform.
 
-Permette di calcolare il "netto" guadagno, SOLO dai vari tagli di abbonamenti della piattaforma (ovviamente nel calcolo sono esclusi eventuali Sponsor, donazioni e anche dai Bits/Cheers).  
-Oltre al classico tasto "Calcola" al di sotto è presente un display che mostra il risultato in € inclusi i centesimi.
-Comprende anche un menù a tendina che permette di scegliere la corretta percentuale in base al Tier di Partner.
+It allows you to calculate estimated net earnings exclusively from Twitch subscriptions. Other revenue sources, such as sponsorships, donations, and Bits/Cheers, are not included in the calculations.
 
-50% => Partner Base/Iniziale  
-60% => Partner Plus  
-70% => Partner Plus 2
+The application features a standard "CALCULATE" button and a result display below it, showing the estimated earnings in euros, including decimal values.
+
+It also includes a dropdown menu to select the appropriate revenue share based on the Twitch Partner tier:
+
+- **50%** – Standard / Initial Partner
+- **60%** – Partner Plus
+- **70%** – Partner Plus 2
